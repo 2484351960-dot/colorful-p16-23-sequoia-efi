@@ -6,6 +6,8 @@
 > 已可用：原生 Wi-Fi、AirDrop（多设备）、蓝牙、内置喇叭、电池与电源识别、CPU 响应优化、触控板。
 >
 > 本文档同时是**改动记录**：每个改动解决什么问题、依据是什么、哪些方案试过但失败，都写在下面。
+>
+> 📄 **Word 版**：[docs/COLORFUL-P16-23-黑苹果优化实录.docx](docs/COLORFUL-P16-23-黑苹果优化实录.docx)（适合离线阅读 / 打印）
 
 ---
 
@@ -96,7 +98,8 @@ sudo pmset -a disablesleep 1
 │       ├── OpenCore.efi
 │       └── config.plist          ← 已脱敏，用前必须填自己的 SMBIOS
 ├── docs/
-│   └── TROUBLESHOOTING.md        排查手册（按现象索引）
+│   ├── TROUBLESHOOTING.md        排查手册（按现象索引）
+│   └── COLORFUL-P16-23-黑苹果优化实录.docx   Word 版完整文档
 └── scripts/
     ├── verify.sh                 体检：逐项检查驱动、网络、音频、电源
     ├── check-usb.sh              EFI 逐字节校验与修复（对付 fskit 静默丢数据）
