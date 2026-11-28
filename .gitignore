@@ -1,0 +1,20 @@
+# macOS 在 U 盘 / 外置卷上留下的垃圾
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+System Volume Information/
+
+# 备份与调试产物（含真实序列号，切勿提交）
+*.bak-*
+*.before-*
+config-debug.plist
+opencore-*.txt
+SysReport/
+
+# 编译产物
+scripts/displays
+scripts/bench
+*.o

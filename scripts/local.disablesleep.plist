@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  开机自动执行 dsh-nosleep.sh，确保 disablesleep = 1。
+  RunAtLoad       开机执行一次
+  StartInterval   之后每 3 分钟看守一次，防止被 powerd 覆盖
+
+  安装：见仓库 README §八
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>local.disablesleep</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/dsh-nosleep.sh</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>StartInterval</key>
+    <integer>180</integer>
+</dict>
+</plist>
